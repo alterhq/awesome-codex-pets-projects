@@ -20,9 +20,8 @@ A curated index of projects, tools, libraries, galleries, and experiments for Co
 ## Desktop Companions And Players
 
 - [OpenPets](https://github.com/alterhq/openpets) - Native macOS desktop pet app with MCP, CLI, assistant setup, release packaging, custom Codex pet support, and shared visible task state. Platform: macOS. License: MIT.
-- [Clawd on Desk]
+- [Clawd on Desk](https://github.com/rullerzhou-afk/clawd-on-desk) - Cross-platform desktop pet that watches Codex CLI, Claude Code, Cursor, opencode, and other AI coding agents. Platform: macOS, Windows, Linux. License: unknown.
 - [DIYPets](https://github.com/smresponsibilities/diypets) - Cross-platform Rust desktop pet engine with a native MCP server, one-click lifecycle hooks for Claude Code and Cursor, 2D/SVG pet studio, and multi-pet herds. Platform: macOS, Windows, Linux. License: MIT OR Apache-2.0.
-(https://github.com/rullerzhou-afk/clawd-on-desk) - Cross-platform desktop pet that watches Codex CLI, Claude Code, Cursor, opencode, and other AI coding agents. Platform: macOS, Windows, Linux. License: unknown.
 - [Petty](https://github.com/LeslieLeung/petty) - Tauri desktop pet player for Codex-compatible pet assets, with built-in pet support and local pet-folder import. Platform: desktop, Tauri. License: unknown.
 - [Petdex Dock](https://github.com/felipetodev/petdex-dock) - Electron desktop Codex pet dock that lives at the edge of the desktop. Platform: desktop, Electron. License: unknown.
 - [Talking Pets](https://github.com/arata-ai-daisuki/talking-pets) - Local Codex pet add-on that monitors assistant speech from local conversation logs and reads it aloud through local TTS. Platform: macOS, Windows, Linux, Node.js, Swift. License: MIT.
