@@ -36,6 +36,7 @@ A curated index of projects, tools, libraries, galleries, and experiments for Co
 
 - [codex-pet-generator-skill](https://github.com/BinaryFroggy/codex-pet-generator-skill) - Codex skill for generating compliant animated Codex pet spritesheets and `pet.json` packages from reference images. Platform: Codex skill, Python. License: unknown.
 - [OpenAI hatch-pet skill](https://github.com/openai/skills/blob/main/skills/.curated/hatch-pet/SKILL.md) - Curated Codex skill workflow for generating, repairing, validating, previewing, and packaging Codex-compatible animated pets. Platform: Codex skill. License: MIT.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Ambient Status And Experiments
 
